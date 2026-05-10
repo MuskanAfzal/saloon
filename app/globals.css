@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #1d1d1d;
+  background: #fff;
+}
+
+::selection {
+  background: #ead6cd;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+}
+
+.section-y {
+  @apply py-16 md:py-24;
+}
+
+.heading-xl {
+  @apply font-display text-4xl md:text-6xl leading-tight tracking-tight;
+}
+
+.heading-lg {
+  @apply font-display text-3xl md:text-5xl leading-tight tracking-tight;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center bg-ink px-7 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-white transition hover:bg-copper;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center border border-ink px-7 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-ink transition hover:bg-ink hover:text-white;
+}
+
+.input {
+  @apply w-full border border-neutral-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-copper;
+}
+
+.label {
+  @apply mb-2 block text-xs font-semibold uppercase tracking-[0.18em] text-muted;
+}
+
+.card {
+  @apply bg-white shadow-soft;
+}
+
+.prose-salon h2 {
+  @apply mt-8 font-display text-3xl;
+}
+
+.prose-salon h3 {
+  @apply mt-6 font-display text-2xl;
+}
+
+.prose-salon p {
+  @apply mt-4 leading-8 text-neutral-700;
+}
+
+.prose-salon ul {
+  @apply mt-4 list-disc pl-6 leading-8 text-neutral-700;
+}
+
+.prose-salon blockquote {
+  @apply my-6 border-l-4 border-copper pl-5 font-display text-2xl italic text-copper;
+}
